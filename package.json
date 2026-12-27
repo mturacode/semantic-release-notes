@@ -1,0 +1,36 @@
+{
+  "name": "semantic-release-notes",
+  "version": "0.1.0",
+  "description": "Release notes that check the code, not only the commit messages.",
+  "type": "module",
+  "bin": {
+    "semantic-release-notes": "bin/semantic-release-notes.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "claude-code-plugin",
+    "release-notes",
+    "changelog",
+    "semver",
+    "breaking-changes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/semantic-release-notes.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "semantic-release-notes",
+  "version": "0.1.0",
+  "description": "Release notes that check the code, not only the commit messages.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/semantic-release-notes",
+  "repository": "https://github.com/mturacode/semantic-release-notes",
+  "license": "MIT",
+  "keywords": [
+    "release-notes",
+    "changelog",
+    "semver",
+    "breaking-changes"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "semantic-release-notes",
+    "shortDescription": "Release notes that check the code, not only the commit messages.",
+    "longDescription": "Release notes that check the code, not only the commit messages. Works on your own machine.",
+    "developerName": "Turac",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/mturacode/semantic-release-notes"
+  }
+}

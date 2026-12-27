@@ -1,0 +1,15 @@
+{
+  "name": "semantic-release-notes",
+  "description": "Release notes that check the code, not only the commit messages.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "semantic-release-notes",
+      "source": "./",
+      "description": "Release notes that check the code, not only the commit messages."
+    }
+  ]
+}
